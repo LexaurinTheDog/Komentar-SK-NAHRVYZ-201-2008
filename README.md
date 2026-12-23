@@ -4,10 +4,11 @@ Odborný komentár k zákonu č. 201/2008 Z. z. o náhradnom výživnom — zák
 
 Komentár obsahuje **24 jednotiek** (§ 1 – § 17 Čl. I vrátane písmenných paragrafov, Čl. II a Čl. III; konsolidované znenie neobsahuje § 3 ani § 6) rozdelených do **2 kapitol**. Pri každej jednotke je uvedené doslovné znenie a vecný výklad.
 
-- **Konsolidované znenie účinné od:** 12. 6. 2026 (verzia `20260612`; účinné ku dňu spracovania 18. 12. 2026)
-- **Zdroj (verzia):** [static.slov-lex.sk/static/SK/ZZ/2008/201/20260612.html](https://static.slov-lex.sk/static/SK/ZZ/2008/201/20260612.html)
-- **Zdroj (PDF):** [ZZ_2008_201_20260612.pdf](https://static.slov-lex.sk/static/pdf/SK/ZZ/2008/201/ZZ_2008_201_20260612.pdf)
-- **Budúce znenia:** Slov-Lex ku dňu spracovania eviduje budúce znenia s účinnosťou od 1. 1. 2027 a od 1. 9. 2027; ich obsah komentár nevykladá.
+- **Konsolidované znenie účinné od:** 1. 1. 2027 (verzia `20270101`; aktualizácia spracovaná 23. 12. 2026)
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 9.
+- **Zdroj (verzia):** [static.slov-lex.sk/static/SK/ZZ/2008/201/20270101.html](https://static.slov-lex.sk/static/SK/ZZ/2008/201/20270101.html)
+- **Zdroj (PDF):** [ZZ_2008_201_20270101.pdf](https://static.slov-lex.sk/static/pdf/SK/ZZ/2008/201/ZZ_2008_201_20270101.pdf)
+- **Budúce znenia:** Slov-Lex ku dňu aktualizácie eviduje budúce znenie s účinnosťou od 1. 9. 2027; jeho obsah komentár nevykladá.
 
 ## Obsah
 

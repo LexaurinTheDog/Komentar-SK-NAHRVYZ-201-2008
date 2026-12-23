@@ -263,25 +263,25 @@ Príklad: Žiadosť bola podaná 25. apríla a podmienky sú splnené. Úrad vyp
 >
 > a) od prvého dňa kalendárneho mesiaca nasledujúceho po mesiaci, v ktorom zanikli dôvody, pre ktoré bola výplata podľa odseku 1 písm. a) alebo písm. b) zastavená, alebo
 >
-> b) odo dňa uvedeného v žiadosti o obnovenie výplaty náhradného výživného, ktorého výplata bola zastavená podľa odseku 1 písm. c), najskôr od prvého dňa kalendárneho mesiaca, v ktorom bola žiadosť o obnovenie výplaty náhradného výživného doručená úradu.
+> b) odo dňa uvedeného v žiadosti o obnovenie výplaty náhradného výživného, ktorého výplata bola zastavená podľa odseku 1 písm. c), najskôr od prvého dňa kalendárneho mesiaca, v ktorom bola žiadosť o obnovenie výplaty náhradného výživného doručená úradu; ak poberateľ náhradného výživného nepožiada o obnovenie výplaty náhradného výživného v lehote dvoch mesiacov od zastavenia výplaty, nárok na náhradné výživné uplynutím tejto lehoty zaniká.
 >
 > (6) Úrad doplatí náhradné výživné za obdobie zastavenia jeho výplaty podľa odseku 1 písm. a) a b), ak podmienky nároku na náhradné výživné počas tohto obdobia boli splnené.
 
-Paragraf 9 upravuje zastavenie a obnovenie výplaty a zmenu výšky náhradného výživného. Zastavenie výplaty je dočasné opatrenie, pri ktorom nárok trvá; odlišuje sa od zániku nároku podľa § 7.
+Paragraf 9 upravuje zastavenie a obnovenie výplaty a zmenu výšky náhradného výživného. Zastavenie výplaty je v zásade dočasné opatrenie, pri ktorom nárok trvá; odlišuje sa od zániku nároku podľa § 7. Od 1. 1. 2027 zákon č. 315/2026 Z. z. doplnil do odseku 5 písm. b) výnimku: pri zastavení výplaty na žiadosť poberateľa nárok zaniká, ak poberateľ v lehote dvoch mesiacov od zastavenia výplaty nepožiada o jej obnovenie.
 
 Odsek 1 obsahuje tri dôvody zastavenia: a) Sociálna poisťovňa, útvar sociálneho zabezpečenia alebo Vojenský úrad sociálneho zabezpečenia nesplnia povinnosť predložiť potvrdenie podľa § 12 ods. 2; b) vznikne dôvod na prešetrenie trvania nároku a jeho výplaty; c) poberateľ sám požiada o zastavenie. Dôvod podľa písmena a) je zvláštny tým, že poberateľ za nečinnosť tretej osoby nezodpovedá; zákon ho preto kompenzuje doplatkom podľa odseku 6.
 
-Odsek 2 určuje okamih zastavenia. Pri dôvodoch podľa písmen a) a b) sa výplata zastaví od prvého dňa mesiaca nasledujúceho po mesiaci, za ktorý už bola dávka vyplatená; nevzniká tak preplatok. Pri žiadosti poberateľa sa výplata zastaví odo dňa uvedeného v žiadosti, najskôr od prvého dňa mesiaca, v ktorom bola žiadosť doručená.
+Odsek 2 určuje okamih zastavenia. Pri dôvodoch podľa písmen a) a b) sa výplata zastaví od prvého dňa mesiaca nasledujúceho po mesiaci, za ktorý už bola dávka vyplatená; nevzniká tak preplatok. Pri žiadosti poberateľa sa výplata zastaví odo dňa uvedeného v žiadosti, najskôr od prvého dňa mesiaca, v ktorom bola žiadosť doručená. Tento deň je zároveň začiatkom dvojmesačnej lehoty podľa odseku 5 písm. b).
 
 Odsek 3 upravuje zvýšenie alebo zníženie dávky pri zmene rozhodujúcich skutočností, napríklad pri zmene súdom určeného výživného, zmene sumy plnenia povinnej osoby, zmene sumy životného minima alebo sirotského dôchodku. Zmena pôsobí od prvého dňa mesiaca, v ktorom nastala. O zvýšení sa písomné rozhodnutie nevyhotovuje (§ 11 ods. 8), proti rozhodnutiu o znížení možno podať odvolanie bez odkladného účinku (§ 11 ods. 9).
 
 Odsek 4 rieši spätné zvýšenie výživného súdom za obdobie, za ktoré už bolo náhradné výživné vyplatené. Úrad doplatí rozdiel v mesiaci nasledujúcom po mesiaci, v ktorom sa o zvýšení dozvedel. Doplatok je obmedzený na rozdiel medzi novou a pôvodnou výškou výživného.
 
-Odsek 5 upravuje obnovenie výplaty, ak pominuli dôvody zastavenia a podmienky nároku trvajú: pri dôvodoch podľa odseku 1 písm. a) a b) od prvého dňa mesiaca nasledujúceho po zániku dôvodov, pri zastavení na žiadosť odo dňa uvedeného v žiadosti o obnovenie, najskôr od mesiaca jej doručenia.
+Odsek 5 upravuje obnovenie výplaty, ak pominuli dôvody zastavenia a podmienky nároku trvajú: pri dôvodoch podľa odseku 1 písm. a) a b) od prvého dňa mesiaca nasledujúceho po zániku dôvodov, pri zastavení na žiadosť odo dňa uvedeného v žiadosti o obnovenie, najskôr od mesiaca jej doručenia. Pri zastavení na žiadosť poberateľa je obnovenie viazané na lehotu: žiadosť o obnovenie treba podať do dvoch mesiacov od zastavenia výplaty. Ak ju poberateľ v tejto lehote nepodá, nárok na náhradné výživné zaniká priamo zo zákona uplynutím lehoty, bez ďalšieho úkonu úradu. Neskoršia žiadosť o obnovenie už nemôže viesť k obnoveniu výplaty; náhradné výživné by mohlo byť znovu poskytované len vtedy, ak by opätovne vznikol nárok podľa § 2. Lehota sa netýka zastavenia podľa odseku 1 písm. a) a b), pri ktorom výplata trvá zastavená, kým nepominú jeho dôvody.
 
 Odsek 6 zaručuje doplatok za obdobie zastavenia podľa písmen a) a b), ak podmienky nároku boli počas neho splnené. Pri zastavení na žiadosť poberateľa sa nedopláca.
 
-Príklad: Úrad zistí, že dieťa možno prestalo študovať, a zastaví výplatu od júna. V auguste sa preukáže, že štúdium trvalo. Úrad obnoví výplatu od septembra a doplatí jún až august.
+Príklad: Úrad zistí, že dieťa možno prestalo študovať, a zastaví výplatu od júna. V auguste sa preukáže, že štúdium trvalo. Úrad obnoví výplatu od septembra a doplatí jún až august. Iný poberateľ požiada o zastavenie výplaty od 1. februára 2027; ak o obnovenie výplaty nepožiada najneskôr do 1. apríla 2027, nárok na náhradné výživné uplynutím lehoty zanikne.
 
 ### § 10 — Vrátenie a zúčtovanie náhradného výživného
 

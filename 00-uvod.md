@@ -2,7 +2,7 @@
 
 ## Charakteristika zákona
 
-Zákon č. 201/2008 Z. z. o náhradnom výživnom je datovaný 15. mája 2008 a nadobudol účinnosť 1. júla 2008 (Čl. III). Nahradil zákon č. 452/2004 Z. z. o náhradnom výživnom v znení zákona č. 613/2004 Z. z. (§ 17) a zároveň upravil väzbu zákona č. 36/2005 Z. z. o rodine na túto dávku (Čl. II). Odvtedy bol viackrát menený; Slov-Lex k dátumu spracovania eviduje 14 časových verzií.
+Zákon č. 201/2008 Z. z. o náhradnom výživnom je datovaný 15. mája 2008 a nadobudol účinnosť 1. júla 2008 (Čl. III). Nahradil zákon č. 452/2004 Z. z. o náhradnom výživnom v znení zákona č. 613/2004 Z. z. (§ 17) a zároveň upravil väzbu zákona č. 36/2005 Z. z. o rodine na túto dávku (Čl. II). Odvtedy bol viackrát menený; Slov-Lex k dátumu aktualizácie eviduje 15 časových verzií vrátane jedného budúceho znenia.
 
 Náhradné výživné je plnenie štátu, ktorým sa prispieva na zabezpečenie výživy nezaopatreného dieťaťa (§ 1). Status nezaopatreného dieťaťa sa posudzuje podľa zákona o prídavku na dieťa (poznámka [1]). Dávka vstupuje do situácií, v ktorých súkromnoprávna vyživovacia povinnosť neplní svoju funkciu: povinná osoba neplatí súdom určené výživné a bol podaný návrh na exekúciu, výživné sa vymáha v cudzine, dieťa prišlo o rodiča a nemá sirotský dôchodok alebo je tento dôchodok nízky, prípadne výživné poukazuje povinná osoba na základe rozhodnutia súdu úradu práce, sociálnych vecí a rodiny (§ 2 ods. 1 písm. a). Kumulatívne sa vyžaduje plnenie povinného predprimárneho vzdelávania alebo povinnej školskej dochádzky, zdržiavanie sa na území Slovenskej republiky a trvalý pobyt (§ 2 ods. 1 písm. b) až d).
 
@@ -12,9 +12,10 @@ Charakteristickými prvkami súčasnej úpravy sú preddavková povaha dávky pr
 
 - **Číslo a názov:** 201/2008 Z. z., zákon o náhradnom výživnom a o zmene a doplnení zákona č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení nálezu Ústavného súdu Slovenskej republiky č. 615/2006 Z. z.
 - **Dátum zákona:** 15. mája 2008; **účinnosť od:** 1. júla 2008 (Čl. III)
-- **Konsolidované znenie, z ktorého komentár vychádza:** účinné od 12. 6. 2026 (verzia `20260612`), účinné ku dňu spracovania 18. 12. 2026
-- **Zdroj:** [Slov-Lex, verzia 20260612](https://static.slov-lex.sk/static/SK/ZZ/2008/201/20260612.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2008/201/ZZ_2008_201_20260612.pdf)
-- **Budúce znenia:** Slov-Lex eviduje budúce (zatiaľ neúčinné) znenia s účinnosťou od 1. 1. 2027 a od 1. 9. 2027. Komentár ich obsah nevykladá; pri aplikácii po týchto dňoch je potrebné overiť aktuálne znenie.
+- **Konsolidované znenie, z ktorého komentár vychádza:** účinné od 1. 1. 2027 (verzia `20270101`); aktualizácia spracovaná 23. 12. 2026
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 9. Zmenu vykonal zákon č. 315/2026 Z. z., ktorý doplnil zánik nároku pri nepodaní žiadosti o obnovenie výplaty v lehote dvoch mesiacov od jej zastavenia na žiadosť poberateľa (§ 9 ods. 5 písm. b).
+- **Zdroj:** [Slov-Lex, verzia 20270101](https://static.slov-lex.sk/static/SK/ZZ/2008/201/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2008/201/ZZ_2008_201_20270101.pdf)
+- **Budúce znenia:** Slov-Lex eviduje budúce (zatiaľ neúčinné) znenie s účinnosťou od 1. 9. 2027. Komentár jeho obsah nevykladá; pri aplikácii po tomto dni je potrebné overiť aktuálne znenie.
 
 ## Systematika zákona
 
