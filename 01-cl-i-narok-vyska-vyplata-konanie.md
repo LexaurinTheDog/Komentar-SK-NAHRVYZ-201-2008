@@ -187,7 +187,7 @@ Ustanovenie neupravuje miestnu príslušnosť ani postavenie ústredia práce, s
 >
 > (2) Odsek 1 písm. b) a c) sa nepoužije, ak ide o náhradné výživné, na ktoré má nárok oprávnená osoba podľa § 2 ods. 1 písm. a) piateho bodu.
 
-Paragraf 7 upravuje zánik nároku na náhradné výživné. Odlišuje sa od zastavenia výplaty (§ 9): pri zastavení nárok trvá a výplata sa môže obnoviť, kým zánikom nárok končí a jeho opätovné poskytovanie predpokladá nový vznik nároku podľa § 2.
+Paragraf 7 upravuje zánik nároku na náhradné výživné. Odlišuje sa od zastavenia výplaty (§ 9): pri zastavení nárok spravidla trvá a výplata sa môže obnoviť, kým zánikom nárok končí a jeho opätovné poskytovanie predpokladá nový vznik nároku podľa § 2. Od 1. 1. 2027 však zákon pozná aj osobitný dôvod zániku upravený mimo § 7: ak bola výplata zastavená na žiadosť poberateľa náhradného výživného (§ 9 ods. 1 písm. c) a poberateľ v lehote dvoch mesiacov od zastavenia výplaty nepožiada o jej obnovenie, nárok uplynutím tejto lehoty zaniká (§ 9 ods. 5 písm. b). Pri zastavení výplaty podľa § 9 ods. 1 písm. a) a b) nárok naďalej trvá bez takéhoto časového obmedzenia.
 
 Dôvody zániku podľa odseku 1 sú tri. Písmeno a) je všeobecné: nárok zanikne, ak oprávnená osoba prestane spĺňať podmienky podľa § 2 – napríklad prestane byť nezaopatreným dieťaťom, stratí trvalý pobyt na území Slovenskej republiky alebo nastane negatívna podmienka podľa § 2 ods. 4.
 
@@ -195,7 +195,7 @@ Písmeno b) zohľadňuje, že náhradné výživné je subsidiárne k plneniu po
 
 Písmeno c) zavádza skratku „poberateľ náhradného výživného“ (fyzická osoba, ktorej úrad dávku vypláca) a spája zánik nároku s porušením procesnej povinnosti: ak poberateľ na výzvu úradu nepreukáže v určenej lehote skutočnosti rozhodujúce pre trvanie nároku, výšku a výplatu (§ 12 ods. 1 písm. c), nárok zanikne. Ide o prísny následok, ktorý dopadá na dieťa za nečinnosť poberateľa. Popri ňom môže úrad pri opakovanom a neodôvodnenom nesplnení tejto povinnosti uložiť pokutu za priestupok (§ 14). Úrad by mal vo výzve určiť primeranú lehotu a upozorniť na následky, keďže zánik nastáva priamo zo zákona.
 
-Odsek 2 vylučuje dôvody podľa písmen b) a c) pri oprávnenej osobe podľa § 2 ods. 1 písm. a) piateho bodu. Pri výživnom poukazovanom úradu sa plnenie povinnej osoby nezohľadňuje zánikom nároku, ale zúčtovaním podľa § 10a ods. 5, a nárok nezaniká ani pre nečinnosť poberateľa. Zostáva len zánik pre nesplnenie podmienok podľa § 2.
+Odsek 2 vylučuje dôvody podľa písmen b) a c) pri oprávnenej osobe podľa § 2 ods. 1 písm. a) piateho bodu. Pri výživnom poukazovanom úradu sa plnenie povinnej osoby nezohľadňuje zánikom nároku, ale zúčtovaním podľa § 10a ods. 5, a nárok nezaniká ani pre nesplnenie povinnosti poberateľa podľa písmena c). Z dôvodov podľa odseku 1 zostáva len zánik pre nesplnenie podmienok podľa § 2. Výluka podľa odseku 2 sa týka len odseku 1, preto sa na túto oprávnenú osobu vzťahuje aj zánik nároku podľa § 9 ods. 5 písm. b), ak bola výplata zastavená na žiadosť poberateľa a ten v lehote dvoch mesiacov nepožiadal o jej obnovenie.
 
 Rozhodnutie o zániku nároku sa vyhotovuje písomne (§ 11 ods. 8 sa vzťahuje len na priznanie a zvýšenie) a odvolanie proti nemu nemá odkladný účinok (§ 11 ods. 9).
 
