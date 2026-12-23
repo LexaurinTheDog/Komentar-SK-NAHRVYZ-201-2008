@@ -271,7 +271,7 @@ Paragraf 9 upravuje zastavenie a obnovenie výplaty a zmenu výšky náhradného
 
 Odsek 1 obsahuje tri dôvody zastavenia: a) Sociálna poisťovňa, útvar sociálneho zabezpečenia alebo Vojenský úrad sociálneho zabezpečenia nesplnia povinnosť predložiť potvrdenie podľa § 12 ods. 2; b) vznikne dôvod na prešetrenie trvania nároku a jeho výplaty; c) poberateľ sám požiada o zastavenie. Dôvod podľa písmena a) je zvláštny tým, že poberateľ za nečinnosť tretej osoby nezodpovedá; zákon ho preto kompenzuje doplatkom podľa odseku 6.
 
-Odsek 2 určuje okamih zastavenia. Pri dôvodoch podľa písmen a) a b) sa výplata zastaví od prvého dňa mesiaca nasledujúceho po mesiaci, za ktorý už bola dávka vyplatená; nevzniká tak preplatok. Pri žiadosti poberateľa sa výplata zastaví odo dňa uvedeného v žiadosti, najskôr od prvého dňa mesiaca, v ktorom bola žiadosť doručená. Tento deň je zároveň začiatkom dvojmesačnej lehoty podľa odseku 5 písm. b).
+Odsek 2 určuje okamih zastavenia. Pri dôvodoch podľa písmen a) a b) sa výplata zastaví od prvého dňa mesiaca nasledujúceho po mesiaci, za ktorý už bola dávka vyplatená; nevzniká tak preplatok. Pri žiadosti poberateľa sa výplata zastaví odo dňa uvedeného v žiadosti, najskôr od prvého dňa mesiaca, v ktorom bola žiadosť doručená. Od tohto dňa sa počíta aj dvojmesačná lehota podľa odseku 5 písm. b).
 
 Odsek 3 upravuje zvýšenie alebo zníženie dávky pri zmene rozhodujúcich skutočností, napríklad pri zmene súdom určeného výživného, zmene sumy plnenia povinnej osoby, zmene sumy životného minima alebo sirotského dôchodku. Zmena pôsobí od prvého dňa mesiaca, v ktorom nastala. O zvýšení sa písomné rozhodnutie nevyhotovuje (§ 11 ods. 8), proti rozhodnutiu o znížení možno podať odvolanie bez odkladného účinku (§ 11 ods. 9).
 
