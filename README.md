@@ -27,3 +27,5 @@ Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](L
 Komentár je poskytovaný „tak, ako je“, bez záruky správnosti, úplnosti či aktuálnosti. Nie je právnou radou a nenahrádza posúdenie konkrétneho prípadu advokátom.
 
 Ďalšie komentáre: [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog)
+
+[Judikatúra](judikatura/README.md)
