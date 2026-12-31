@@ -18,6 +18,19 @@ Oprávnenou osobou je len nezaopatrené dieťa, ktoré „má nárok na náhradn
 
 Zákon v konsolidovanom znení neobsahuje § 3 ani § 6; číslovanie paragrafov sa nemenilo, preto po § 2 nasleduje priamo § 4 a po § 5 § 7.
 
+
+<a name="jud-sk-851054bab33a6decadf6"></a>
+
+**Judikatúra — § 1**
+
+[Najvyšší správny súd Slovenskej republiky · 7Sžsk/81/2020 · 2021-12-15 · ECLI:SK:NSSSR:2021:3019200278.1](judikatura/c1763d61ef5ec7861756c767.md)
+
+**Relevantné odôvodnenie**
+
+> Navyše táto prioritizácia zodpovedá účelu náhradného výživného podľa § 1 zákona č. 201/2008 Z. z., ktorým má štát len prispievať na zabezpečenie výživy nezaopatreného dieťaťa. Jeho účelom teda nie je vyrovnať dlh na výživnom namiesto povinného, ale len pomôcť oprávnenému s krytím priebežne vznikajúcich výdavkov na výživu.
+
+**Význam pre ustanovenie** — Náhradné výživné má podľa súdu prispievať na priebežné potreby nezaopatreného dieťaťa, nie vyrovnávať dlh namiesto povinného.
+
 ### § 2 — Nárok na náhradné výživné
 
 **Znenie predpisu:**
